@@ -1,0 +1,64 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dhruv Unfolded — Blog</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <header class="bg-white shadow">
+    <div class="max-w-5xl mx-auto px-6 py-6 flex items-center justify-between">
+      <div>
+        <a href="/" class="text-2xl font-bold">Dhruv Unfolded</a>
+        <p class="text-sm text-gray-500">Thoughts, Stories & More</p>
+      </div>
+      <nav class="space-x-4">
+        <a href="/" class="text-gray-600 hover:text-gray-900">Home</a>
+        <a href="/about.html" class="text-gray-600 hover:text-gray-900">About Me</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-6 py-10">
+    <!-- New post form -->
+    <section class="mb-10">
+      <h2 class="text-xl font-semibold mb-4">Share your story</h2>
+      <form id="postForm" class="bg-white p-6 rounded-lg shadow">
+        <div class="mb-4">
+          <label class="block text-sm font-medium mb-1">Title</label>
+          <input id="title" class="w-full border rounded px-3 py-2" placeholder="A catchy title"/>
+        </div>
+        <div class="mb-4">
+          <label class="block text-sm font-medium mb-1">Your name</label>
+          <input id="author" class="w-full border rounded px-3 py-2" placeholder="Your name"/>
+        </div>
+        <div class="mb-4">
+          <label class="block text-sm font-medium mb-1">Content</label>
+          <textarea id="content" rows="6" class="w-full border rounded px-3 py-2" placeholder="Write your blog post..."></textarea>
+        </div>
+        <div class="flex justify-end">
+          <button type="submit" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Post</button>
+        </div>
+      </form>
+      <p class="text-xs text-gray-500 mt-2">Posts are stored on the server and cannot be deleted from the website.</p>
+    </section>
+
+    <!-- Posts list -->
+    <section>
+      <h2 class="text-xl font-semibold mb-6">Latest posts</h2>
+      <div id="posts" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+    </section>
+  </main>
+
+  <footer class="bg-white border-t mt-12">
+    <div class="max-w-5xl mx-auto px-6 py-6 flex items-center justify-between">
+      <div class="text-sm text-gray-600">© Dhruv Unfolded</div>
+      <div class="text-sm text-gray-500">Made with ♥</div>
+    </div>
+  </footer>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>
